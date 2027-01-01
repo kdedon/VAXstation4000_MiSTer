@@ -1,0 +1,4 @@
+`verilator_config
+public_flat_rw -module "ka49_xrom" -var "x_d"
+public_flat_rw -module "ka49_dma" -var "m_rdat"
+public_flat -module "l2_slow" -var "rdat"
